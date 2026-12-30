@@ -1,0 +1,16 @@
+.bg-secondary {
+background-color: #1E3E62 !important;
+}
+.copyright {
+background-color: #213555;
+}
+.bg-primary {
+background-color: #3E5879 !important;
+}
+nav{
+font-weight: 700;
+}
+.img-card{
+height: 18vw;
+object-fit: cover;
+}
