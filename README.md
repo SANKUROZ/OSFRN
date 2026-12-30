@@ -48,7 +48,7 @@ Karena buku acuan menggunakan Laravel 9 sedangkan proyek ini dibangun di atas **
 
 1. **Clone repositori ini**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/SANKUROZ/OSFRN.git
    cd OSFRN
    ```
 
